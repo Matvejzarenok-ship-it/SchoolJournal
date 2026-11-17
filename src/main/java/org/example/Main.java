@@ -21,7 +21,7 @@ public class Main {
         boolean running = true;
 
         while (running) {
-            System.out.println("\n========== SCHOOL JOURNAL — MASTER ==========");
+            System.out.println("\n========== SCHOOL JOURNAL — RESOLVED ==========");
             System.out.println("1. Добавить ученика");
             System.out.println("2. Добавить предмет");
             System.out.println("3. Выставить оценку");
@@ -68,10 +68,7 @@ public class Main {
             return;
         }
 
-        Student student = new Student(
-                studentId++, firstName, lastName, className
-        );
-
+        Student student = new Student(studentId++, firstName, lastName, className);
         students.add(student);
 
         System.out.println("Ученик успешно добавлен!");
@@ -87,7 +84,6 @@ public class Main {
         }
 
         subjects.add(new Subject(subjectId++, name));
-
         System.out.println("Предмет успешно добавлен!");
     }
 
@@ -128,7 +124,6 @@ public class Main {
         }
 
         grades.add(new Grade(student, subject, value));
-
         System.out.println("Оценка успешно выставлена!");
     }
 
@@ -192,7 +187,6 @@ public class Main {
         }
 
         double average = calculateAverage(student);
-
         System.out.printf("Средний балл: %.2f%n", average);
     }
 
@@ -218,8 +212,7 @@ public class Main {
             double average = calculateAverage(student);
 
             if (average >= minAverage && hasGrades(student)) {
-                System.out.printf("%s | Средний балл: %.2f%n",
-                        student, average);
+                System.out.printf("%s | Средний балл: %.2f%n", student, average);
                 found = true;
             }
         }
@@ -300,9 +293,7 @@ public class Main {
     private static double readDouble() {
         while (true) {
             try {
-                return Double.parseDouble(
-                        scanner.nextLine().replace(',', '.')
-                );
+                return Double.parseDouble(scanner.nextLine().replace(',', '.'));
             } catch (NumberFormatException e) {
                 System.out.print("Введите число: ");
             }
