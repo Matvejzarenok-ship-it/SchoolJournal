@@ -21,7 +21,7 @@ public class Main {
         boolean running = true;
 
         while (running) {
-            System.out.println("\n========== SCHOOL JOURNAL ==========");
+            System.out.println("\n========== SCHOOL JOURNAL — MASTER ==========");
             System.out.println("1. Добавить ученика");
             System.out.println("2. Добавить предмет");
             System.out.println("3. Выставить оценку");
